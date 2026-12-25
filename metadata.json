@@ -1,0 +1,6 @@
+{
+  "name": "ระบบเยี่ยมบ้านนักเรียน (Homevisit)",
+  "description": "ระบบจัดเก็บข้อมูลเยี่ยมบ้านนักเรียนรายบุคคล เชื่อมโยงสิทธิ์ตามบทบาท (ผู้ดูแลระบบ ครูที่ปรึกษา นักเรียน) พิมพ์รายงาน A4 และชุดไฟล์โมดูล PHP/MySQL พร้อมใช้งาน",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
